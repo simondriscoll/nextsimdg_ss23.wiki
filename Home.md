@@ -14,7 +14,7 @@ Boost library can be installed using `sudo apt-get install boost`
 
 ## Eigen3.4 library 
 
-The version of this library is newer then the one that can be found in the Ubuntu repo's. To install download version [3.4.0][https://gitlab.com/libeigen/eigen/-/tags/3.4.0]. Extract the file into a directory referred to as the `<source_dir>`. Then perform the following commands
+The version of this library is newer than the one that can be found in the Ubuntu repo's. To install download version [3.4.0](https://gitlab.com/libeigen/eigen/-/tags/3.4.0). Extract the file into a directory referred to as the `<source_dir>`. Then perform the following commands
 `mkdir ~/.local/lib/eigen-3.4.0; cd ~/.local/lib/eigen-3.4.0; cmake <source_dir>; make install
 
 ## Compile neXtSIM_DG 
