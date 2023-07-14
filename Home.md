@@ -20,7 +20,7 @@ The version of this library is newer than the one that can be found in the Ubunt
 ## Catch2 
 
 To install Catch2 version 2 run 
-`git clone git clone https://github.com/catchorg/Catch2.git -b v2.x`
+`git clone https://github.com/catchorg/Catch2.git -b v2.x`
 Go into the `Catch2` directory and run `cmake -Bbuild -H. -DBUILD_TESTING=OFF` then run `sudo cmake --build build/ --target install`. 
 
 ## Compile neXtSIM_DG 
