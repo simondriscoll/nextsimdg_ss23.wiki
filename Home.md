@@ -6,7 +6,7 @@ Before compiling the project the following libraries need to be installed
 
 ##  netcdf-4 library
 
-NetCDF library can be installed in Ubuntu using `sudo apt-get install libnetcdf-dev`
+NetCDF library can be installed in Ubuntu using `sudo apt-get install libnetcdf-dev libnetcdf-c++4-dev`
 
 ## boost library 
 
